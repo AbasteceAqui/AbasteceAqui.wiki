@@ -4,9 +4,10 @@
 * [Planejamento Da Release](Planejamento-Da-Release)
 ** [Backlog Do Produto](Backlog-Do-Produto)
 
->>> | |_.Data de Ínicio|_.Data de Fim| 
->>> |[[Sprint 0]]|23/05/2016|30/05/2016| 
->>> |[[Sprint 1]]|31/05/2016|06/06/2016| 
->>> |[[Sprint 2]]|07/05/2016|13/06/2016| 
->>> |[[Sprint 3]]|14/06/2016|20/06/2016| 
->>> |[[Sprint 4]]|21/06/2016|27/06/2016| 
+| |_.Data de Ínicio|_.Data de Fim| 
+------------ | -------------
+|[[Sprint 0]]|23/05/2016|30/05/2016| 
+|[[Sprint 1]]|31/05/2016|06/06/2016| 
+|[[Sprint 2]]|07/05/2016|13/06/2016| 
+|[[Sprint 3]]|14/06/2016|20/06/2016| 
+|[[Sprint 4]]|21/06/2016|27/06/2016| 
