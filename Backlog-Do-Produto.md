@@ -74,7 +74,7 @@
 
 ---
 
-* Usuário: motoristas e empresários.
+*  * Usuário: motoristas e empresários.
 
 ## Histórias Técnicas
 
