@@ -1,7 +1,7 @@
 # Histórias de Usuários
 
-US01 - 13
-Eu Como Usuário
+### US01 - 13
+**Eu Como** Usuário
 Desejo determinar uma rota entre dois municípios
 Para que eu possa visualizar os melhores municípios para abastecer durante a viagem.
 
@@ -89,9 +89,11 @@ Desejo atuar como tracker
 Para garantir a qualidade do projeto.
 
 ### TS08 - 5 Pontos
-Eu Como Desenvolvedor
-Desejo implementar testes funcionais
-Para garantir o comportamento correto das requisições da aplicação .
+**Eu Como** Desenvolvedor
+
+**Desejo** implementar testes funcionais
+
+**Para** garantir o comportamento correto das requisições da aplicação .
 
 
 
