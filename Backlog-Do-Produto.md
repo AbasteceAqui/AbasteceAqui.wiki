@@ -1,6 +1,6 @@
 ## Histórias de Usuários
 
-### US01 - 13
+### US01 - 13 Pontos
 
 **Eu Como** Usuário
 
@@ -54,7 +54,7 @@
 
 **Desejo** visualizar gráficos da comparação do preço dos combustíveis por município 
 
-**Para **analisar a diferença de preço entre os municípios desejados.
+**Para** analisar a diferença de preço entre os municípios desejados.
 
 ### US08  - 5 Pontos
 
@@ -71,6 +71,8 @@
 **Desejo** visualizar o ranking do desvio padrão dos combustíveis no estado
 
 **Para** que eu possa verificar a discrepância dos preços dos combustíveis
+
+---
 
 * Usuário: motoristas e empresários.
 
