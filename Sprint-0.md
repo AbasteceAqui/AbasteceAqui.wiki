@@ -72,11 +72,11 @@
 ![](http://i.imgur.com/pOJUxtv.png)
 # 4. Qualidade
 ## 4.1 Saikuro
-Classes
+
 ![Classes](http://i.imgur.com/nCInjFt.png)
-Metodos
+
 ![Methods](http://i.imgur.com/ugrSLXg.png)
-Arquivos
+
 ![Arquivos](http://i.imgur.com/upQgvHg.png)
 
 ## 4.2 Rails Best Practices
