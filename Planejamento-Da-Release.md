@@ -14,8 +14,18 @@ Detalhes e histórias completas podem ser encontrados em Backlog Do Produto.
 
 ## 3. RoadMap
 
-![RoadMap](http://i.imgur.com/PY074Hi.png)
+![RoadMap](http://i.imgur.com/5m6n5MW.png)
 
 # 4. Papéis
 
-![papeis](http://i.imgur.com/7t8ZHsh.png)
+Descrição dos papéis
+
+* Scrum Master: Faz com que o scrum seja seguido no projeto, serve como escudo para o time, remove quaisquer problemas e impedimentos afetando a equipe.
+
+* Product Owner: Define o backlog, prioriza histórias de usuário, valida as funcionalidades feitas.
+
+* Tracker: Controla e assegura a qualidade do código. Responsável pelo custo.
+
+* Developer: Atua como um membro do time de desenvolvimento.
+
+![papeis](http://i.imgur.com/3YEK4AF.png)
