@@ -75,5 +75,5 @@
 ## 4.2 Rails Best Practices
 ## 4.3 Cobertura (Rspec)
 ## 4.4 Stats
-[Stats](http://i.imgur.com/2Egx0cr.png)
+![Stats](http://i.imgur.com/2Egx0cr.png)
 ## 4.5 Flay
