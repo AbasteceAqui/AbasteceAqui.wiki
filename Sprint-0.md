@@ -2,15 +2,17 @@
 ## 1.1 Papéis
 ## 1.2 Backlog Da Sprint
 ## 1.3 Histórias De Usuário
-# 2. Quadros
-## 2.1 Conhecimento
-## 2.2 Pareamento
-## 2.3 Retrospectiva
-## 2.4 Burndown
-## 2.5 Velocity
-# 3. Qualidade
-## 3.1 Saikuro
-## 3.2 Rails Best Practices
-## 3.3 Cobertura (Rspec)
-## 3.4 Stats
-## 3.5 Flay
+# 2. Resultados
+## 2.1 EVM
+## 2.2 Burndown
+## 2.3 Velocity
+# 3. Quadros 
+## 3.1 Conhecimento
+## 3.2 Pareamento
+## 3.3 Freqüência
+# 4. Qualidade
+## 4.1 Saikuro
+## 4.2 Rails Best Practices
+## 4.3 Cobertura (Rspec)
+## 4.4 Stats
+## 4.5 Flay
