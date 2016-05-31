@@ -80,10 +80,13 @@
 ![Arquivos](http://i.imgur.com/upQgvHg.png)
 
 ## 4.2 Rails Best Practices
-![Rails Best Practices](http://i.imgur.com/mKL3h3D.png)
+![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
 
 ## 4.3 Cobertura (Rspec)
+![Cobertura](http://i.imgur.com/y929UjP.png)
+
 ## 4.4 Stats
 ![Stats](http://i.imgur.com/2Egx0cr.png)
+
 ## 4.5 Flay
 ![Flay](http://i.imgur.com/2cmzgWN.png)
