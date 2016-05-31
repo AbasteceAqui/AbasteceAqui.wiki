@@ -9,3 +9,8 @@
 ## 2.4 Burndown
 ## 2.5 Velocity
 # 3. Qualidade
+## 3.1 Saikuro
+## 3.2 Rails Best Practices
+## 3.3 Cobertura (Rspec)
+## 3.4 Stats
+## 3.5 Flay
