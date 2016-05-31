@@ -72,8 +72,18 @@
 ![](http://i.imgur.com/pOJUxtv.png)
 # 4. Qualidade
 ## 4.1 Saikuro
+Classes
+![Classes](http://i.imgur.com/nCInjFt.png)
+Metodos
+![Methods](http://i.imgur.com/ugrSLXg.png)
+Arquivos
+![Arquivos](http://i.imgur.com/upQgvHg.png)
+
 ## 4.2 Rails Best Practices
+![Rails Best Practices](http://i.imgur.com/mKL3h3D.png)
+
 ## 4.3 Cobertura (Rspec)
 ## 4.4 Stats
 ![Stats](http://i.imgur.com/2Egx0cr.png)
 ## 4.5 Flay
+![Flay](http://i.imgur.com/2cmzgWN.png)
