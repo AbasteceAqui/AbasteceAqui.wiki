@@ -1,6 +1,12 @@
 # 1. Planejamento Da Sprint
 ## 1.1 Papéis
+
+![](http://i.imgur.com/u0AshIs.png)
+
 ## 1.2 Backlog Da Sprint
+
+![](http://i.imgur.com/2kAMrwX.png)
+
 ## 1.3 Histórias De Usuário
 
 ### US01 - 13 Pontos
@@ -53,13 +59,17 @@
 
 # 2. Resultados
 ## 2.1 EVM
+![](http://i.imgur.com/IAVBHtX.png)
 ## 2.2 Burndown
+![](http://i.imgur.com/MIYT6fo.png)
 ## 2.3 Velocity
 # 3. Quadros 
 ## 3.1 Conhecimento
 ![](http://i.imgur.com/R3PhEfC.png)
 ## 3.2 Pareamento
+![](http://i.imgur.com/EDD0naf.png)
 ## 3.3 Freqüência
+![](http://i.imgur.com/pOJUxtv.png)
 # 4. Qualidade
 ## 4.1 Saikuro
 ## 4.2 Rails Best Practices
