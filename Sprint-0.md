@@ -83,7 +83,7 @@
 ![Rails Best Practices](http://i.imgur.com/U6WdANS.png)
 
 ## 4.3 Cobertura (Rspec)
-![Cobertura](http://i.imgur.com/y929UjP.png)
+![Cobertura](http://i.imgur.com/ibvGLD2.png)
 
 ## 4.4 Stats
 ![Stats](http://i.imgur.com/2Egx0cr.png)
